@@ -158,33 +158,103 @@ principles.
 
 ---
 
-## 🎯 Current Goals
+---
 
-```text
-DSA                 ████████░░  80%
-Cybersecurity       ███████░░░  70%
-Web Development     ███████░░░  70%
-Machine Learning    ██████░░░░  60%
-AI                  ██████░░░░  60%
+## 🎯 Current Focus
 
-I'm working towards becoming a strong software engineer with expertise
-in cybersecurity and AI-driven solutions.
+I'm currently focused on becoming a strong software engineer with a
+specialization in **Cybersecurity and AI-driven solutions**.
 
-🌱 Beyond Technology
+- 🔐 Strengthening practical cybersecurity skills
+- 🤖 Exploring AI/ML applications in cybersecurity
+- 💻 Improving Data Structures & Algorithms
+- 🌐 Building secure and user-focused web applications
+- 🧪 Practicing cybersecurity through TryHackMe
+- 🚀 Building practical projects that solve real-world problems
 
-Outside the world of code, I'm a devoted animal lover and a nature
-enthusiast.
+---
 
-I enjoy spending time with animals and being outdoors. Nature helps me
-disconnect from screens, recharge, and come back with a fresh perspective.
-
-🤝 Let's Connect
-
-I'm always open to collaborating on interesting projects, cybersecurity
-challenges, AI/ML projects, and software development ideas.
+## 🏆 Coding Profiles
 
 <div align="center">
 
+<a href="YOUR_LEETCODE_PROFILE_URL">
+  <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+</a>
+&nbsp;
+
+<a href="YOUR_HACKERRANK_PROFILE_URL">
+  <img src="https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black"/>
+</a>
+&nbsp;
+
+<a href="YOUR_GFG_PROFILE_URL">
+  <img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white"/>
+</a>
+&nbsp;
+
+<a href="YOUR_CODECHEF_PROFILE_URL">
+  <img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/>
+</a>
+&nbsp;
+
+<a href="YOUR_CODEFORCES_PROFILE_URL">
+  <img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
+## 📈 Coding Journey
+
+<div align="center">
+
+| 🧩 Problems Solved | 🔥 Active Days | 🏁 Contests | 📊 Submissions |
+|:---:|:---:|:---:|:---:|
+| **500+** | **236** | **8** | **210+** |
+
+</div>
+
+My problem-solving journey focuses on strengthening **Data Structures &
+Algorithms, competitive programming, and logical problem-solving**.
+
+### DSA Progress
+
+- 🟢 **Easy:** 192
+- 🟡 **Medium:** 136
+- 🔴 **Hard:** 23
+
+---
+
+## 🌱 Beyond Technology
+
+Outside the world of technology, I'm a **devoted animal lover** and a
+**nature enthusiast**.
+
+I enjoy spending time with animals and being outdoors. Nature gives me
+a chance to disconnect from screens, recharge, and return to my work
+with a fresh perspective.
+
+---
+
+## 🤝 Let's Connect
+
+I'm always interested in collaborating on:
+
+- 🔐 Cybersecurity projects
+- 🤖 AI/ML applications
+- 💻 Software development
+- 🧩 DSA and problem-solving
+- 🚀 Innovative real-world projects
+
+If you're working on something interesting, feel free to connect.
+
+<div align="center">
+
+### 💻 Build → 🔐 Secure → 🤖 Innovate → 🚀 Impact
+
+</div>
 💻 Build → 🔐 Secure → 🤖 Innovate → 🚀 Impact
 
 </div> ```
